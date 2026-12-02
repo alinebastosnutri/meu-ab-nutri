@@ -1,0 +1,5 @@
+MEU AB NUTRI — piloto 0.2
+
+Publicação de teste: crie um repositório separado chamado meu-ab-nutri no GitHub. Extraia este ZIP, envie os cinco arquivos do aplicativo à raiz (index.html, manifest.webmanifest, sw.js e os dois ícones), faça commit e habilite Settings > Pages > Deploy from a branch > main > / (root). Não altere o repositório AB NutriCheck.
+
+A carteira usa armazenamento local não criptografado, sem sincronização. O código é identificador local, não senha. Use somente dados fictícios até validação de privacidade, segurança e alertas clínicos. Lembretes aparecem na interface, sem notificações em segundo plano. Instalação e cache offline dependem do navegador e de HTTPS; ainda precisam ser testados em dispositivos reais. A janela de 7 dias de associação temporal é exploratória. Não há SARC-F.
